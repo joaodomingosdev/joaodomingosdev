@@ -1,42 +1,61 @@
-# Hi there, I'm João Domingos 👋
+Hi there, I'm João Domingos 👋
 
-### Front-end Developer | Web Development
+Front-end Developer | Web Development
 
 I'm a Computer Engineering student and aspiring Front-end Developer based in Luanda, Angola. I enjoy building responsive, accessible and user-friendly web applications.
 
 I'm continuously improving my programming skills and exploring modern web technologies to grow as a developer.
 
-### 🚀 Technologies & Tools
+🚀 Technologies & Tools
 
-**Currently working with:**
-- HTML5
-- CSS3
-- JavaScript
-- Git
-- GitHub
+Current Skills:
 
-**Currently learning:**
-- React
-- Modern JavaScript
-- Responsive Web Design
+HTML5
 
-### 💻 What I'm focused on
+CSS3
 
-- Building responsive web interfaces.
-- Improving my JavaScript programming skills.
-- Learning React and modern front-end development.
-- Developing practical projects to strengthen my experience.
+JavaScript
 
-### 📌 Featured Projects
+Git
 
-- **Entrega Já** — A delivery platform focused on improving the delivery experience.
-- **Personal Portfolio** — My personal space to showcase my skills and projects.
+GitHub
 
-### 🤝 Let's Connect
+Currently Learning:
 
-- LinkedIn: https://www.linkedin.com/in/domingosdev
-- GitHub: https://github.com/joaodomingosdev
+React
 
----
+Modern JavaScript
 
-*Always learning, building and improving.*
+Responsive Web Design
+
+Next Technologies to Explore:
+
+TypeScript
+
+Next.js
+
+💻 What I'm Focused On
+
+Building responsive web interfaces.
+
+Strengthening my JavaScript skills.
+
+Learning React and component-based development.
+
+Exploring modern front-end technologies.
+
+Developing practical projects to improve my experience.
+
+📌 Featured Projects
+
+Entrega Já — A delivery platform focused on improving the delivery experience.
+
+Personal Portfolio — My personal space to showcase my skills and projects.
+
+🤝 Let's Connect
+
+LinkedIn: https://www.linkedin.com/in/domingosdev
+
+GitHub: https://github.com/joaodomingosdev
+
+Always learning, building and improving.
